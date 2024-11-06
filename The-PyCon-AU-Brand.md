@@ -6,8 +6,6 @@ This is a work in progress.
 
 PyCon AU's brand colours are as follows.
 
-![img](./colours.svg) 
-
 | Colour | Pantone | CIELab | CMYK | Display P3 | sRGB |
 | - | - | - | - | - | - |
 | Wattle Leaf | 7480 C | `color(lab 66.05 -68.86 24.21)` | 78 0 80 0 | `color(display-p3 0.1117 0.7282 0.4683)` | `rgb(0, 191, 111)` ️️️️⚠️ |

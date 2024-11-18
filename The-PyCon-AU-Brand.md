@@ -6,10 +6,10 @@ This is a work in progress.
 
 PyCon AU's brand colours are as follows.
 
-| Colour | Pantone | CIELab | CMYK | Display P3 | sRGB | Hex |
+| Colour | Pantone | CIELab | CMYK | Display P3 | sRGB decimal | sRGB hex |
 | - | - | - | - | - | - | - |
-| Wattle Leaf | 7480 C | `color(lab 66.05 -68.86 24.21)` | 78 0 80 0 | `color(display-p3 0.1117 0.7282 0.4683)` | `rgb(0, 191, 111)` ️️️️⚠️ | #00bf6f |
-| Wattle Flower | 7549 C | `color(lab 79.81 19.38 94.82)` | 0 22 100 0 | `color(display-p3 0.967 0.7281 0.1557)` | `rgb(255, 182, 0)` ⚠️ | #ffb500 |
+| Wattle Leaf | 7480 C | `color(lab 66.05 -68.86 24.21)` | 78 0 80 0 | `color(display-p3 0.1117 0.7282 0.4683)` | `rgb(0, 191, 111)` ️️️️⚠️ | #00bf6f ⚠️ |
+| Wattle Flower | 7549 C | `color(lab 79.81 19.38 94.82)` | 0 22 100 0 | `color(display-p3 0.967 0.7281 0.1557)` | `rgb(255, 182, 0)` ⚠️ | #ffb500 ⚠️ |
 | Desert Sand | 4012 C | `color(lab 63.09 45.63 52.32)` | 0 64 80 0 | `color(display-p3 0.8719 0.4799 0.2904)` | `rgb(234, 115, 61)` | #ea733d |
 | Red Centre | 200 C | `color(lab 41.43 65.63 34.16)` | 0 100 76 13 | `color(display-p3 0.6931 0.1481 0.2073)` | `rgb(186, 12, 47)` | #ba0c2f |
 | Lorikeet Blue | 6096 C | `color(lab 42.97 13.70 -38.24)` | 71 65 0 0 | `color(display-p3 0.372 0.3749 0.6296)` | `rgb(95, 95, 165)` | #5f5fa5 |

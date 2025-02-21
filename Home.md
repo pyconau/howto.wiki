@@ -1,7 +1,13 @@
 # How to run a PyCon AU
 
-TODO: Add the secrets of the curliverse. 
+To run a PyCon AU you will need:
 
+* [A core team of organisers](core-team-roles)
+* A venue
+* Speakers
+* Attendees
+* Volunteers
+* Sponsors
 
 ## How we ran past PyCon AUs
 

@@ -2,10 +2,10 @@
 
 To run a PyCon AU you will need:
 
-* [A core team of organisers](core-team-roles)
+* [[A core team of organisers|core-team-roles]]
 * A venue
 * Speakers
-* Attendees
+* [[Attendees|Attendees]]
 * Volunteers
 * Sponsors
 

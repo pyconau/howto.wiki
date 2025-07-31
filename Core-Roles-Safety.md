@@ -1,4 +1,4 @@
-The PyCon AU Code of Conduct exists to ensure all attendees are safe, and feel safe, at PyCon AU. The Head of Safety focuses on providing that safety.
+The Head of Safety helps PyCon AU to be a respectful and inclusive environment where all attendees can be, and feel, safe. This is done by documenting and communicating expectations about attendee behaviour both generally (for all attendees) and specifically (for attendees who have experience, witnessed, or performed behaviour that may violate our code of conduct).
 
 The Head of Safety's main responsibilities are:
 

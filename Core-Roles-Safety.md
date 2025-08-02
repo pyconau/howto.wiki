@@ -1,4 +1,4 @@
-The Head of Safety helps PyCon AU to be a respectful and inclusive environment by proactively encouraging respectful and inclusive attendee behaviour.
+The Head of Safety helps PyCon AU to be a respectful and inclusive environment by proactively encouraging respectful and inclusive behaviour from all those at PyCon AU.
 
 The Head of Safety's main responsibilities are:
 

@@ -4,7 +4,7 @@ To run a PyCon AU you will need:
 
 * [[A core team of organisers|core-team-roles]]
 * A venue
-* Speakers
+* [[Speakers|program]]
 * [[Attendees|Attendees]]
 * Volunteers
 * Sponsors

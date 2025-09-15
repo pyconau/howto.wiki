@@ -2,6 +2,11 @@ Financial aid is responsible for advertising, and selecting financial aid.
 
 Financial aid requests should come in via a web form, you will need to ask for 
 
+# Requests for financial add
+
+Announce that you are opening applications for financial aid. Your period for this should cover 
+
+ 
 - Name
 - location
 - contact details
@@ -16,3 +21,7 @@ Financial aid requests should come in via a web form, you will need to ask for
 - Have you received financial aid to attend past PyCon AU conferences?
 
 # Assigning budget 
+The financial aid budget will need to support several different goals: 
+- Supporting speakers who could otherwise not attend with travel and accommodation
+- Supporting attendees who could otherwise not attend with travel and accommodation
+- Supporting attendees who could not otherwise attend with free tickets (these should be accounted for at Cost Of Goods Sold) 

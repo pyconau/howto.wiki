@@ -45,6 +45,8 @@ Before the CfP can open you'll need to have whatever tool you're using ready to 
 
 If you're using PreTalx then there will probably be prior years' events you can look at to get an idea of how to configure your event. There's a bunch of event-specific settings that are reasonably obvious, and then there's settings specific to the CfP. The main things you're going to need to set up in the CfP section are a Session Type for your standard talk (traditionally a 30-minute talk), a Track for each of your specialist tracks as well as the Main Conference, and then the Headline and Text for the PreTalx CfP landing page. Then you should add your close date as the deadline, bearing in mind that we generally define our close time as a date "Anywhere on Earth" (AoE). The AoE approach avoids confusion over timezones but the way we generally implement it is to take midnight in the time zone with the largest negative offset from UTC, convert that into the local time of the conference venue, and set that time as the CfP deadline in PreTalx.
 
+For review to work well, proposals should be as anonymous as possible. The CfP instructions should instruct proposers to avoid names, biographic details, and anything else that would clearly identify them. Unfortunately this can sometimes include projects where they are a sole contributor so they may need some help working out how to do this. Anonymisation can also be fixed on our side, more on that below.
+
 We also add a bunch of Custom Fields that are important:
 
 * Presentation-specific questions:
@@ -62,3 +64,26 @@ We also add a bunch of Custom Fields that are important:
   * We **must** get permission from the speaker(s) to post recordings of the presentation under a CC BY-NC-SA license. Again, if they don't give this permission they can still present but we must not post a recording.
 
 The main issue we've had with PreTalx around tracks is that PreTalx assumes that any given proposal is only going to be submitted to one and only one track. PyCon AU has traditionally been fairly flexible with tracks and is fine with the idea that people can submit to multiple tracks. In 2025 we tried having track selection as a separate Custom Field but inadvertently left the "normal" track selection enabled as well. This caused confusion. If PreTalx adds the ability to submit to multiple tracks then that would be fantastic, if not it may be worth trying a few ways of doing this to work out what the least confusing workaround is.
+
+Lastly it's worth having a rough idea of how many proposals you're going to need. A one-day specialist track using our traditional 30-minute talk slots will need 10 presentations. The Education track has generally run a Student Showcase that fills several talk slots so they need less. A main conference day that starts with a keynote and ends with lightning talks will need 6 30-minute talks per room, so in 2025 with two days of talks across three rooms we needed 6 * 3 * 2 = 36 talks. The conference may want to sell some talk slots to sponsors so knowing how many of those are going to be sold, and thus deducted from the number you need, is important.
+
+### Launching the CfP
+
+This will require coordination with whoever is handling marketing and/or communications since you want the announcement of your CfP to reach as many people as possible. You'll want to post to a bunch of mailing lists and social media networks. You'll also want to reach out to various local user groups, including getting people to talk about the conference and the CfP if possible. In keeping with The Goal, the goal here is to get as broad a selection of proposals as possible so you've got a really good pool from which you can construct the schedule. You're likely to get questions while the CfP is open as well, usually around things like subject matter or financial aid. It's good to respond to these promptly so they don't get lost.
+
+### Closing the CfP
+
+Assuming you set the deadline in PreTalx the CfP will close at the time you set and you don't have to do anything. One thing to be aware of are that people will often ask to submit after close and they should generally be told that we don't do that. I'm not your Dad though (unless I am, but that would be odd) so you do what you feel is right. The bigger thing to be aware of as you come up to your close date though is whether you have enough proposals.
+
+The "right" number of proposals is not really a thing but what you want is, firstly, enough to fill your program. In reality you need significantly more than that because you will 100% get proposals that you don't want to put on. You want enough proposals so that you can reject the ones that don't pass muster and still have enough left to fill the schedule. If you're getting close (a week out is a good time to check) to your CfP close date and you feel like you don't have enough proposals you _can_ extend the CfP but this will eat in to your review time and possibly throw out things like planned Thunderdome dates. To extend or not is a very situational decision. 2025 was the first year PyCon AU extended its CfP and it was very much the right idea, however 2025 was running on a very compressed timeframe for Reasons™ and so had been running with, arguably, a too-short CfP to begin with. Do what you feel is right.
+
+### Anonymisation
+
+Our traditional review process has involved a first pass by reviewers where all proposals are anonymised. The people submitting proposals are not always perfect at ensuring their proposals are sufficiently anonymous though. PreTalx will hide the obvious identifying fields during anonymous review and it also allows authorised users to redact information in other fields. You and/or one or more designated people who are willing to sit out the anonymised review phase should go through all the proposals and redact anything that could be identifying. This can include:
+
+* names
+* institutions (e.g. a proposal once mentioned that the presenter was a student at a specific school)
+* projects (e.g. where the presenter is also the sole contributor)
+* links to prior presentations, or prior instances of the same presentation
+
+PreTalx will indicate whether a proposal has been through the anonymisation review process by changing the icon next to it in the main list of submissions from a square to... some kind of secret agent looking thing.

@@ -8,3 +8,4 @@ These are the main roles needed in the core team:
 - [Volunteers Coordinator](core-roles-volunteers-coordinator)
 - [Sponsorships](core-roles-sponsorships)
 - [Social Media](core-roles-social-media)
+- [Financial Aid](core-roles-financial-aid) 

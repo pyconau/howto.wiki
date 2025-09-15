@@ -14,3 +14,5 @@ Financial aid requests should come in via a web form, you will need to ask for
 - Do you identify as a member of an under-represented group?
 - Are you looking for support in getting a ticket? 
 - Have you received financial aid to attend past PyCon AU conferences?
+
+# Assigning budget 

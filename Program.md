@@ -97,3 +97,21 @@ This may be entirely your job or the Director may want to have some (or all) say
 You are going to want a decently-sized pool of people to review all the wonderful proposals you just got. The expectation of reviewers is that they're going to review as many proposals as they can (ideally all of them, but that's 100% aspirational), and that they will provide some level of feedback into Thunderdome. That feedback can be nothing, it can be a list of proposals that they want to highlight (both positively and negatively), or it can be participating in Thunderdome itself (more on that later). Specialist Track organisers are automatically reviewers since they're going to be reviewing the proposals for their track but they're encouraged to review all the proposals since sometimes a proposal to one track (or to the main conference) may also be a good fit for another track (or the main conference) and so it helps if they're aware of these. Again, local user groups are a possible source of extra reviewers. Past speakers are also good candidates. The main criteria are that they have at least some understanding of the vibe of the community and that the overall pool contains as much diversity as possible so as to get the most diverse range of input we can.
 
 Timing-wise the only constraint is that the reviewers be ready to go once the CfP has closed and the final anonymisation pass has been done. That said, reviewers can be added late but they'll have less time to do anonymised review.
+
+## Proposal Review
+
+The goal of this stage is gathering feedback from your reviewers that will inform which proposals are selected to go on your initial schedule, waitlists, and backup lists. How you do this is up to you but I'll describe how it's been done for the last several PyCons AU and you should use as much or as little as you want.
+
+PreTalx allows users to be added to a review team, and allows review phases to be defined. We define two phases, the first anonymised and the second not. During the anonymised phase the reviewers are presented with the proposal with none of the indentifying fields visible, and any redactions applied during the anonymisation pass in place. The reviewer then assigns a score, represented as an integer between -2 and +2, and an optional comment. The meaning of the scores is as follows:
+
+* +2 - I will fight for this proposal to be on the program
+* +1 - I support this proposal being on the program
+* 0 - I have no opinion on this proposal either way
+* -1 - I do not support this proposal being on the program
+* -2 - I will fight against this proposal being on the program
+
+Once the anonymised review phase is complete, reviewers can go back and reassess their scores and/or comments.
+
+### Why anonymisation?
+
+We all have unconscious biases, whether we like to admit it or not, and we want to, in the initial phase, judge the **proposal** and not the **speaker**. Sometimes a well-known speaker may also submit a proposal that is weak and we don't want their profile to influence the review when a lesser-known speaker submitting a proposal of the same quality would not get that benefit. Both of these problems are solved by having an anonymous review phase. There are absolutely proposals where knowing who the speaker is, or what their background is, is an important factor in whether a talk is accepted but this is dealt with by having the second de-anonymised phase.

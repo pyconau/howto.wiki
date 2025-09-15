@@ -22,12 +22,12 @@ The rest of this document assumes you're following something close to this struc
 
 ## The Sequence of Events
 
-1. Determine Specialist Tracks (must be done before CfP can open)
+1. Determine Specialist Tracks (should be done before CfP opens)
 2. Call for Proposals (must be complete 4 or more months prior to conference open)
 3. Finding and Locking In Keynotes (should be done as soon as practical)
 4. Recruiting Reviewers (can be done during CfP)
-5. Proposal Review (allow 2-3 weeks, starting ~1 week after CfP close)
-6. Thunderdome (allow one day, ideally)
+5. Proposal Review (allow 2-3 weeks, starting after CfP close and final anonymisation pass)
+6. Thunderdome (allow one full day, ideally)
 7. Schedule Construction (should be ready ~3 months out from conference, **will** change)
 8. Lightning Talks (working out who's selecting, and who's hosting)
 9. Pre-Conference (everything between initial schedule release and conference open)

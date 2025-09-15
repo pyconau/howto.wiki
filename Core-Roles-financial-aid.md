@@ -25,3 +25,5 @@ The financial aid budget will need to support several different goals:
 - Supporting speakers who could otherwise not attend with travel and accommodation
 - Supporting attendees who could otherwise not attend with travel and accommodation
 - Supporting attendees who could not otherwise attend with free tickets (these should be accounted for at Cost Of Goods Sold) 
+
+Travel for international speakers (Beyond NZ) is very expensive and can eat up a lot of your budget. Consider only offering travel assistance for people within Australia. 

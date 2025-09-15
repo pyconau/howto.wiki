@@ -4,11 +4,14 @@ How program works is (and should be) very much up to the Program Chair. What I'm
 
 ## The Sequence of Events
 
-1. Determine Specialist Tracks
-2. Call for Proposals
-3. Recruiting Reviewers
-4. Proposal Review
-5. Thunderdome
-6. Schedule Construction
-7. Pre-Conference
-8. Conference
+1. Determine Specialist Tracks (must be done before CfP can open)
+2. Call for Proposals (must be complete 4 or more months prior to conference open)
+3. Finding and Locking In Keynotes (should be done as soon as practical)
+4. Recruiting Reviewers (can be done during CfP)
+5. Proposal Review (allow 2-3 weeks, starting ~1 week after CfP close)
+6. Thunderdome (allow one day, ideally)
+7. Schedule Construction (should be ready ~3 months out from conference, **will** change)
+8. Pre-Conference (everything between initial schedule release and conference open)
+9. Conference (on-the-ground cat herding)
+
+## 

@@ -48,17 +48,17 @@ If you're using PreTalx then there will probably be prior years' events you can 
 We also add a bunch of Custom Fields that are important:
 
 * Presentation-specific questions:
-** Content warnings - Ask whether the proposal should have content warnings displayed in the program. It's a good idea to point to some guidelines on what kinds of content should have what kinds of warnings.
-** AV Requests - Speakers should be able to assume we'll have the equipment to project slides from a laptop. If they need anything special like audio playback, live cameras, or whatever we need to know so we can work out how to do it, or if it's not workable.
+  * Content warnings - Ask whether the proposal should have content warnings displayed in the program. It's a good idea to point to some guidelines on what kinds of content should have what kinds of warnings.
+  * AV Requests - Speakers should be able to assume we'll have the equipment to project slides from a laptop. If they need anything special like audio playback, live cameras, or whatever we need to know so we can work out how to do it, or if it's not workable.
 * Speaker-specific questions:
-** What pronouns do they use?
-** What are their social media handles?
-** Are they part of an under-represented community?
-** Do they want to be on the announcements mailing list?
-** Do they need financial aid to attend the event? **IMPORTANT:** It **must** be made clear that the speaker requiring financial aid **will not** directly inform whether their proposal is accepted. Acceptance comes first, and then if financial aid becomes a problem we may have to drop the proposal out in favour of an alternate. 
+  * What pronouns do they use?
+  * What are their social media handles?
+  * Are they part of an under-represented community?
+  * Do they want to be on the announcements mailing list?
+  * Do they need financial aid to attend the event? **IMPORTANT:** It **must** be made clear that the speaker requiring financial aid **will not** directly inform whether their proposal is accepted. Acceptance comes first, and then if financial aid becomes a problem we may have to drop the proposal out in favour of an alternate. 
 * Legal butt-covering:
-** The speaker(s) **must** assert to us that they have the legal right to present everything in their proposal.
-** If we're doing live streaming we **must** get permission from the speaker(s) to do this. If we don't get it they can still present but we have to make sure they're not streamed.
-** We **must** get permission from the speaker(s) to post recordings of the presentation under a CC BY-NC-SA license. Again, if they don't give this permission they can still present but we must not post a recording.
+  * The speaker(s) **must** assert to us that they have the legal right to present everything in their proposal.
+  * If we're doing live streaming we **must** get permission from the speaker(s) to do this. If we don't get it they can still present but we have to make sure they're not streamed.
+  * We **must** get permission from the speaker(s) to post recordings of the presentation under a CC BY-NC-SA license. Again, if they don't give this permission they can still present but we must not post a recording.
 
 The main issue we've had with PreTalx around tracks is that PreTalx assumes that any given proposal is only going to be submitted to one and only one track. PyCon AU has traditionally been fairly flexible with tracks and is fine with the idea that people can submit to multiple tracks. In 2025 we tried having track selection as a separate Custom Field but inadvertently left the "normal" track selection enabled as well. This caused confusion. If PreTalx adds the ability to submit to multiple tracks then that would be fantastic, if not it may be worth trying a few ways of doing this to work out what the least confusing workaround is.

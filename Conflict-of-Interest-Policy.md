@@ -59,9 +59,11 @@ If two Safety team members are in a romantic relationship, are close family, or 
 
 ### Complaints involving people you know
 
-If a complaint comes in and you have a significant personal relationship — positive or negative — with anyone involved, tell the Safety lead immediately. If you are the Safety lead, tell the conference directors.
+If a complaint comes in and any party is a close friend, partner, family member, someone you're in significant conflict with, or any other person that could be considered a conflict of interest: inform the Safety lead immediately.
 
-You must step aside from that complaint entirely, and not access notes, communications or decisions about the matter.
+If you are the Safety lead, or the Safety lead is unavailable, inform the conference directors.
+
+Until the Safety lead or the conference directors (as appropriate) determines otherwise you must step aside from the complaint entirely, and not access notes, communications or decisions made about the matter.
 
 ## Record-keeping
 

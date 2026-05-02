@@ -1,6 +1,8 @@
 # The PyCon AU Brand
 
-This is a work in progress.
+PyConAU's classic curlyboi will always be fondly remembered. This page captures our classic-boi for use when referencing historical PyCon's AU.
+
+The current 2026 brand has not been 'published' and is held by the current organising committee for use/approval by the conference director.
 
 ## Colours
 
